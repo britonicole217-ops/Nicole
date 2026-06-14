@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tele-Enfermagem</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+<!-- PÁGINA INICIAL -->
+
+<div id="homePage">
+
+<header>
+
+<div class="logo">
+🏥 Tele-Enfermagem
+</div>
+
+<button onclick="abrirLogin()">
+Entrar
+</button>
+
+</header>
+
+<div class="hero">
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200">
+
+<h1>
+Cuidados de Saúde Inteligentes
+</h1>
+
+<p>
+Conecte-se com enfermeiros, realize triagens,
+acompanhe a sua saúde e receba lembretes de
+medicação diretamente no seu telemóvel.
+</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+👩‍⚕️
+<h3>Enfermeiro</h3>
+<p>Fale com profissionais.</p>
+</div>
+
+<div class="card">
+🩺
+<h3>Triagem</h3>
+<p>Avaliação inicial.</p>
+</div>
+
+<div class="card">
+💊
+<h3>Lembretes</h3>
+<p>Não esqueça a medicação.</p>
+</div>
+
+<div class="card">
+❤️
+<h3>Monitorização</h3>
+<p>Acompanhe a saúde.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- LOGIN -->
+
+<div id="loginPage" class="hidden">
+
+<div class="login-box">
+
+<h2>Iniciar Sessão</h2>
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+<input
+type="password"
+id="pin"
+placeholder="PIN">
+
+<button onclick="entrar()">
+Entrar
+</button>
+
+<button onclick="voltarInicio()">
+Voltar
+</button>
+
+</div>
+
+</div>
+
+<!-- APP -->
+
+<div id="appPage" class="hidden">
+
+<div class="top-app">
+
+<div>
+<h2>Olá, Maria 👋</h2>
+<p>Como podemos ajudar?</p>
+</div>
+
+<div class="bell">
+🔔
+</div>
+
+</div>
+
+<div id="conteudo">
+
+<div class="grid">
+
+<div class="menu-card">
+👩‍⚕️
+<p>Falar com Enfermeiro</p>
+</div>
+
+<div class="menu-card">
+🩺
+<p>Triagem Inicial</p>
+</div>
+
+<div class="menu-card">
+📹
+<p>Acompanhamento</p>
+</div>
+
+<div class="menu-card">
+💊
+<p>Lembretes</p>
+</div>
+
+</div>
+
+<div class="health-card">
+❤️ Monitorização de Saúde
+</div>
+
+<div class="reminder-card">
+<h3>Próximo lembrete</h3>
+<p>Medicação - 08:00</p>
+<p>1 comprimido</p>
+</div>
+
+</div>
+
+<div class="bottom-nav">
+
+<div onclick="inicio()">
+🏠
+<p>Início</p>
+</div>
+
+<div onclick="historico()">
+📄
+<p>Histórico</p>
+</div>
+
+<div onclick="mensagens()">
+💬
+<p>Mensagens</p>
+</div>
+
+<div onclick="perfil()">
+👤
+<p>Perfil</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
